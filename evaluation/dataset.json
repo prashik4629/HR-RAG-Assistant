@@ -1,0 +1,365 @@
+[
+    {
+        "id": "LEAVE-001",
+        "category": "Leave",
+        "question": "How many annual paid leaves do employees get?",
+        "expected_answer": "18 days per calendar year",
+        "expected_source": "leave_policy.txt",
+        "expected_keywords": [
+            "18 days"
+        ]
+    },
+    {
+        "id": "LEAVE-002",
+        "category": "Leave",
+        "question": "How much annual leave is accrued per completed month?",
+        "expected_answer": "1.5 days per completed month of service",
+        "expected_source": "leave_policy.txt",
+        "expected_keywords": [
+            "1.5"
+        ]
+    },
+    {
+        "id": "LEAVE-003",
+        "category": "Leave",
+        "question": "What is the maximum annual leave carry-forward limit?",
+        "expected_answer": "10 days",
+        "expected_source": "leave_policy.txt",
+        "expected_keywords": [
+            "10 days"
+        ]
+    },
+    {
+        "id": "LEAVE-004",
+        "category": "Leave",
+        "question": "How many paid sick leaves are available per year?",
+        "expected_answer": "10 days per calendar year",
+        "expected_source": "leave_policy.txt",
+        "expected_keywords": [
+            "10 days"
+        ]
+    },
+    {
+        "id": "LEAVE-005",
+        "category": "Leave",
+        "question": "How many casual leaves can employees take per year?",
+        "expected_answer": "Up to 6 days per calendar year",
+        "expected_source": "leave_policy.txt",
+        "expected_keywords": [
+            "6 days"
+        ]
+    },
+    {
+        "id": "LEAVE-006",
+        "category": "Leave",
+        "question": "When is a medical certificate required for sick leave?",
+        "expected_answer": "For 3 or more consecutive sick days, submitted within 5 working days of returning to work",
+        "expected_source": "leave_policy.txt",
+        "expected_keywords": [
+            "3",
+            "consecutive",
+            "5 working days"
+        ]
+    },
+    {
+        "id": "LEAVE-007",
+        "category": "Leave",
+        "question": "Can unused sick leave be carried forward to the next year?",
+        "expected_answer": "No, sick leave does not carry forward",
+        "expected_source": "leave_policy.txt",
+        "expected_keywords": [
+            "carry forward"
+        ],
+        "manual_review": true
+    },
+    {
+        "id": "LEAVE-008",
+        "category": "Leave",
+        "question": "Who must approve unpaid leave?",
+        "expected_answer": "Both the direct manager and HR",
+        "expected_source": "leave_policy.txt",
+        "expected_keywords": [
+            "manager",
+            "HR"
+        ]
+    },
+    {
+        "id": "COC-001",
+        "category": "Code of Conduct",
+        "question": "Who should employees disclose conflicts of interest to?",
+        "expected_answer": "HR and the employee's manager",
+        "expected_source": "code_of_conduct_policy.txt",
+        "expected_keywords": [
+            "HR",
+            "manager"
+        ]
+    },
+    {
+        "id": "COC-002",
+        "category": "Code of Conduct",
+        "question": "How can employees confidentially report code of conduct violations?",
+        "expected_answer": "Through the HR portal ethics reporting form or dedicated ethics mailbox",
+        "expected_source": "code_of_conduct_policy.txt",
+        "expected_keywords": [
+            "HR portal",
+            "ethics"
+        ]
+    },
+    {
+        "id": "COC-003",
+        "category": "Code of Conduct",
+        "question": "What are the consequences of violating the code of conduct?",
+        "expected_answer": "Disciplinary action up to and including termination for cause",
+        "expected_source": "code_of_conduct_policy.txt",
+        "expected_keywords": [
+            "disciplinary",
+            "termination"
+        ]
+    },
+    {
+        "id": "EXIT-001",
+        "category": "Exit Process",
+        "question": "Within how many working days is a resignation acknowledged?",
+        "expected_answer": "3 working days",
+        "expected_source": "exit_process_policy.txt",
+        "expected_keywords": [
+            "3 working days"
+        ]
+    },
+    {
+        "id": "EXIT-002",
+        "category": "Exit Process",
+        "question": "When is the final settlement processed?",
+        "expected_answer": "Within 45 days of the last working day",
+        "expected_source": "exit_process_policy.txt",
+        "expected_keywords": [
+            "45 days"
+        ]
+    },
+    {
+        "id": "EXIT-003",
+        "category": "Exit Process",
+        "question": "When are the relieving letter and experience certificate issued?",
+        "expected_answer": "Within 10 working days of the last working day, after completion of handover and asset return",
+        "expected_source": "exit_process_policy.txt",
+        "expected_keywords": [
+            "10 working days",
+            "handover",
+            "asset"
+        ]
+    },
+    {
+        "id": "HOL-001",
+        "category": "Holidays",
+        "question": "How many fixed public holidays does the company observe annually?",
+        "expected_answer": "12 public holidays per calendar year",
+        "expected_source": "holidays_policy.txt",
+        "expected_keywords": [
+            "12"
+        ]
+    },
+    {
+        "id": "HOL-002",
+        "category": "Holidays",
+        "question": "How many floating holidays do employees receive annually?",
+        "expected_answer": "2 floating holidays per year",
+        "expected_source": "holidays_policy.txt",
+        "expected_keywords": [
+            "2"
+        ]
+    },
+    {
+        "id": "HOL-003",
+        "category": "Holidays",
+        "question": "When must compensatory leave for working on a public holiday be taken?",
+        "expected_answer": "Within 30 days",
+        "expected_source": "holidays_policy.txt",
+        "expected_keywords": [
+            "30 days"
+        ]
+    },
+    {
+        "id": "MP-001",
+        "category": "Maternity Paternity",
+        "question": "How much paid maternity leave is available to eligible employees?",
+        "expected_answer": "26 weeks",
+        "expected_source": "maternity_paternity_policy.txt",
+        "expected_keywords": [
+            "26 weeks"
+        ]
+    },
+    {
+        "id": "MP-002",
+        "category": "Maternity Paternity",
+        "question": "How much paid paternity leave is available?",
+        "expected_answer": "2 weeks, to be taken within 3 months of the child's birth",
+        "expected_source": "maternity_paternity_policy.txt",
+        "expected_keywords": [
+            "2 weeks",
+            "3 months"
+        ]
+    },
+    {
+        "id": "MP-003",
+        "category": "Maternity Paternity",
+        "question": "How much paid adoption leave is available for adopting a child under one year old?",
+        "expected_answer": "12 weeks",
+        "expected_source": "maternity_paternity_policy.txt",
+        "expected_keywords": [
+            "12 weeks"
+        ]
+    },
+    {
+        "id": "NOTICE-001",
+        "category": "Notice Period",
+        "question": "What is the standard notice period after probation?",
+        "expected_answer": "60 days or 2 calendar months, except termination for cause",
+        "expected_source": "notice_period_policy.txt",
+        "expected_keywords": [
+            "60 days"
+        ]
+    },
+    {
+        "id": "NOTICE-002",
+        "category": "Notice Period",
+        "question": "What is the notice period for Director-level employees and above?",
+        "expected_answer": "90 days",
+        "expected_source": "notice_period_policy.txt",
+        "expected_keywords": [
+            "90 days"
+        ]
+    },
+    {
+        "id": "NOTICE-003",
+        "category": "Notice Period",
+        "question": "When must the handover document be reviewed with the manager?",
+        "expected_answer": "No later than 10 days before the last working day",
+        "expected_source": "notice_period_policy.txt",
+        "expected_keywords": [
+            "10 days"
+        ]
+    },
+    {
+        "id": "PROB-001",
+        "category": "Probation",
+        "question": "What is the standard probation period for new full-time employees?",
+        "expected_answer": "3 months or 90 calendar days, unless the offer letter specifies otherwise",
+        "expected_source": "probation_policy.txt",
+        "expected_keywords": [
+            "3 months"
+        ]
+    },
+    {
+        "id": "PROB-002",
+        "category": "Probation",
+        "question": "What is the notice period during probation?",
+        "expected_answer": "15 days of written notice or payment in lieu of notice",
+        "expected_source": "probation_policy.txt",
+        "expected_keywords": [
+            "15 days"
+        ]
+    },
+    {
+        "id": "PROB-003",
+        "category": "Probation",
+        "question": "What is the maximum extension of the probation period?",
+        "expected_answer": "2 additional months",
+        "expected_source": "probation_policy.txt",
+        "expected_keywords": [
+            "2",
+            "months"
+        ]
+    },
+    {
+        "id": "REIM-001",
+        "category": "Reimbursement",
+        "question": "What is the maximum one-time home office setup allowance?",
+        "expected_answer": "15,000 in local currency",
+        "expected_source": "reimbursement_policy.txt",
+        "expected_keywords": [
+            "15000"
+        ]
+    },
+    {
+        "id": "REIM-002",
+        "category": "Reimbursement",
+        "question": "What is the monthly internet reimbursement limit?",
+        "expected_answer": "1,500 in local currency per month",
+        "expected_source": "reimbursement_policy.txt",
+        "expected_keywords": [
+            "1500"
+        ]
+    },
+    {
+        "id": "REIM-003",
+        "category": "Reimbursement",
+        "question": "What is the standard deadline for submitting reimbursement claims?",
+        "expected_answer": "Within 30 days of incurring the expense",
+        "expected_source": "reimbursement_policy.txt",
+        "expected_keywords": [
+            "30 days"
+        ]
+    },
+    {
+        "id": "TRAVEL-001",
+        "category": "Travel Expense",
+        "question": "Who must approve international business travel?",
+        "expected_answer": "The employee's manager and department head",
+        "expected_source": "travel_expense_policy.txt",
+        "expected_keywords": [
+            "manager",
+            "department head"
+        ]
+    },
+    {
+        "id": "TRAVEL-002",
+        "category": "Travel Expense",
+        "question": "Which airfare class is permitted for employees below Director level on flights under 6 hours?",
+        "expected_answer": "Economy class",
+        "expected_source": "travel_expense_policy.txt",
+        "expected_keywords": [
+            "economy"
+        ]
+    },
+    {
+        "id": "TRAVEL-003",
+        "category": "Travel Expense",
+        "question": "What is the deadline for submitting trip-related expenses?",
+        "expected_answer": "Within 15 days of returning from travel",
+        "expected_source": "travel_expense_policy.txt",
+        "expected_keywords": [
+            "15 days"
+        ]
+    },
+    {
+        "id": "WFH-001",
+        "category": "Work From Home",
+        "question": "How many days per week can eligible employees normally work from home?",
+        "expected_answer": "Up to 2 days per week",
+        "expected_source": "work_from_home_policy.txt",
+        "expected_keywords": [
+            "2 days"
+        ]
+    },
+    {
+        "id": "WFH-002",
+        "category": "Work From Home",
+        "question": "How much advance notice is required for occasional additional work-from-home days?",
+        "expected_answer": "At least 1 day in advance",
+        "expected_source": "work_from_home_policy.txt",
+        "expected_keywords": [
+            "1 day"
+        ]
+    },
+    {
+        "id": "WFH-003",
+        "category": "Work From Home",
+        "question": "What are the core working hours for fully remote employees?",
+        "expected_answer": "10:00 AM to 4:00 PM local time",
+        "expected_source": "work_from_home_policy.txt",
+        "expected_keywords": [
+            "10",
+            "4"
+        ]
+    }
+]

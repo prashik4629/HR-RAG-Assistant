@@ -1,0 +1,677 @@
+{
+    "summary": {
+        "total_questions": 35,
+        "hit_at_1": 0.9714,
+        "hit_at_3": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.9857,
+        "average_latency_ms": 209.634
+    },
+    "results": [
+        {
+            "id": "LEAVE-001",
+            "category": "Leave",
+            "question": "How many annual paid leaves do employees get?",
+            "expected_source": "leave_policy.txt",
+            "retrieved_sources": [
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "maternity_paternity_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 593.986
+        },
+        {
+            "id": "LEAVE-002",
+            "category": "Leave",
+            "question": "How much annual leave is accrued per completed month?",
+            "expected_source": "leave_policy.txt",
+            "retrieved_sources": [
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "maternity_paternity_policy.txt",
+                "reimbursement_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 241.773
+        },
+        {
+            "id": "LEAVE-003",
+            "category": "Leave",
+            "question": "What is the maximum annual leave carry-forward limit?",
+            "expected_source": "leave_policy.txt",
+            "retrieved_sources": [
+                "leave_policy.txt",
+                "exit_process_policy.txt",
+                "leave_policy.txt",
+                "notice_period_policy.txt",
+                "leave_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 262.812
+        },
+        {
+            "id": "LEAVE-004",
+            "category": "Leave",
+            "question": "How many paid sick leaves are available per year?",
+            "expected_source": "leave_policy.txt",
+            "retrieved_sources": [
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "holidays_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 258.998
+        },
+        {
+            "id": "LEAVE-005",
+            "category": "Leave",
+            "question": "How many casual leaves can employees take per year?",
+            "expected_source": "leave_policy.txt",
+            "retrieved_sources": [
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "holidays_policy.txt",
+                "leave_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 177.954
+        },
+        {
+            "id": "LEAVE-006",
+            "category": "Leave",
+            "question": "When is a medical certificate required for sick leave?",
+            "expected_source": "leave_policy.txt",
+            "retrieved_sources": [
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "probation_policy.txt",
+                "exit_process_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 196.303
+        },
+        {
+            "id": "LEAVE-007",
+            "category": "Leave",
+            "question": "Can unused sick leave be carried forward to the next year?",
+            "expected_source": "leave_policy.txt",
+            "retrieved_sources": [
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "exit_process_policy.txt",
+                "holidays_policy.txt",
+                "leave_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 189.998
+        },
+        {
+            "id": "LEAVE-008",
+            "category": "Leave",
+            "question": "Who must approve unpaid leave?",
+            "expected_source": "leave_policy.txt",
+            "retrieved_sources": [
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "notice_period_policy.txt",
+                "leave_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 174.25
+        },
+        {
+            "id": "COC-001",
+            "category": "Code of Conduct",
+            "question": "Who should employees disclose conflicts of interest to?",
+            "expected_source": "code_of_conduct_policy.txt",
+            "retrieved_sources": [
+                "code_of_conduct_policy.txt",
+                "code_of_conduct_policy.txt",
+                "code_of_conduct_policy.txt",
+                "code_of_conduct_policy.txt",
+                "code_of_conduct_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 198.686
+        },
+        {
+            "id": "COC-002",
+            "category": "Code of Conduct",
+            "question": "How can employees confidentially report code of conduct violations?",
+            "expected_source": "code_of_conduct_policy.txt",
+            "retrieved_sources": [
+                "code_of_conduct_policy.txt",
+                "code_of_conduct_policy.txt",
+                "code_of_conduct_policy.txt",
+                "code_of_conduct_policy.txt",
+                "code_of_conduct_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 174.251
+        },
+        {
+            "id": "COC-003",
+            "category": "Code of Conduct",
+            "question": "What are the consequences of violating the code of conduct?",
+            "expected_source": "code_of_conduct_policy.txt",
+            "retrieved_sources": [
+                "code_of_conduct_policy.txt",
+                "code_of_conduct_policy.txt",
+                "notice_period_policy.txt",
+                "code_of_conduct_policy.txt",
+                "code_of_conduct_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 176.616
+        },
+        {
+            "id": "EXIT-001",
+            "category": "Exit Process",
+            "question": "Within how many working days is a resignation acknowledged?",
+            "expected_source": "exit_process_policy.txt",
+            "retrieved_sources": [
+                "exit_process_policy.txt",
+                "notice_period_policy.txt",
+                "exit_process_policy.txt",
+                "exit_process_policy.txt",
+                "leave_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 170.636
+        },
+        {
+            "id": "EXIT-002",
+            "category": "Exit Process",
+            "question": "When is the final settlement processed?",
+            "expected_source": "exit_process_policy.txt",
+            "retrieved_sources": [
+                "exit_process_policy.txt",
+                "exit_process_policy.txt",
+                "reimbursement_policy.txt",
+                "notice_period_policy.txt",
+                "probation_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 196.824
+        },
+        {
+            "id": "EXIT-003",
+            "category": "Exit Process",
+            "question": "When are the relieving letter and experience certificate issued?",
+            "expected_source": "exit_process_policy.txt",
+            "retrieved_sources": [
+                "exit_process_policy.txt",
+                "notice_period_policy.txt",
+                "reimbursement_policy.txt",
+                "leave_policy.txt",
+                "exit_process_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 187.156
+        },
+        {
+            "id": "HOL-001",
+            "category": "Holidays",
+            "question": "How many fixed public holidays does the company observe annually?",
+            "expected_source": "holidays_policy.txt",
+            "retrieved_sources": [
+                "holidays_policy.txt",
+                "holidays_policy.txt",
+                "leave_policy.txt",
+                "holidays_policy.txt",
+                "holidays_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 176.436
+        },
+        {
+            "id": "HOL-002",
+            "category": "Holidays",
+            "question": "How many floating holidays do employees receive annually?",
+            "expected_source": "holidays_policy.txt",
+            "retrieved_sources": [
+                "holidays_policy.txt",
+                "holidays_policy.txt",
+                "leave_policy.txt",
+                "leave_policy.txt",
+                "holidays_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 159.983
+        },
+        {
+            "id": "HOL-003",
+            "category": "Holidays",
+            "question": "When must compensatory leave for working on a public holiday be taken?",
+            "expected_source": "holidays_policy.txt",
+            "retrieved_sources": [
+                "holidays_policy.txt",
+                "leave_policy.txt",
+                "holidays_policy.txt",
+                "holidays_policy.txt",
+                "holidays_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 175.147
+        },
+        {
+            "id": "MP-001",
+            "category": "Maternity Paternity",
+            "question": "How much paid maternity leave is available to eligible employees?",
+            "expected_source": "maternity_paternity_policy.txt",
+            "retrieved_sources": [
+                "maternity_paternity_policy.txt",
+                "leave_policy.txt",
+                "maternity_paternity_policy.txt",
+                "maternity_paternity_policy.txt",
+                "leave_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 166.468
+        },
+        {
+            "id": "MP-002",
+            "category": "Maternity Paternity",
+            "question": "How much paid paternity leave is available?",
+            "expected_source": "maternity_paternity_policy.txt",
+            "retrieved_sources": [
+                "maternity_paternity_policy.txt",
+                "leave_policy.txt",
+                "maternity_paternity_policy.txt",
+                "maternity_paternity_policy.txt",
+                "maternity_paternity_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 178.692
+        },
+        {
+            "id": "MP-003",
+            "category": "Maternity Paternity",
+            "question": "How much paid adoption leave is available for adopting a child under one year old?",
+            "expected_source": "maternity_paternity_policy.txt",
+            "retrieved_sources": [
+                "maternity_paternity_policy.txt",
+                "maternity_paternity_policy.txt",
+                "maternity_paternity_policy.txt",
+                "maternity_paternity_policy.txt",
+                "leave_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 169.735
+        },
+        {
+            "id": "NOTICE-001",
+            "category": "Notice Period",
+            "question": "What is the standard notice period after probation?",
+            "expected_source": "notice_period_policy.txt",
+            "retrieved_sources": [
+                "notice_period_policy.txt",
+                "probation_policy.txt",
+                "probation_policy.txt",
+                "notice_period_policy.txt",
+                "notice_period_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 182.782
+        },
+        {
+            "id": "NOTICE-002",
+            "category": "Notice Period",
+            "question": "What is the notice period for Director-level employees and above?",
+            "expected_source": "notice_period_policy.txt",
+            "retrieved_sources": [
+                "notice_period_policy.txt",
+                "notice_period_policy.txt",
+                "notice_period_policy.txt",
+                "leave_policy.txt",
+                "notice_period_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 188.546
+        },
+        {
+            "id": "NOTICE-003",
+            "category": "Notice Period",
+            "question": "When must the handover document be reviewed with the manager?",
+            "expected_source": "notice_period_policy.txt",
+            "retrieved_sources": [
+                "notice_period_policy.txt",
+                "maternity_paternity_policy.txt",
+                "exit_process_policy.txt",
+                "notice_period_policy.txt",
+                "exit_process_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 200.596
+        },
+        {
+            "id": "PROB-001",
+            "category": "Probation",
+            "question": "What is the standard probation period for new full-time employees?",
+            "expected_source": "probation_policy.txt",
+            "retrieved_sources": [
+                "probation_policy.txt",
+                "notice_period_policy.txt",
+                "probation_policy.txt",
+                "probation_policy.txt",
+                "probation_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 157.263
+        },
+        {
+            "id": "PROB-002",
+            "category": "Probation",
+            "question": "What is the notice period during probation?",
+            "expected_source": "probation_policy.txt",
+            "retrieved_sources": [
+                "probation_policy.txt",
+                "notice_period_policy.txt",
+                "notice_period_policy.txt",
+                "probation_policy.txt",
+                "probation_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 185.046
+        },
+        {
+            "id": "PROB-003",
+            "category": "Probation",
+            "question": "What is the maximum extension of the probation period?",
+            "expected_source": "probation_policy.txt",
+            "retrieved_sources": [
+                "probation_policy.txt",
+                "probation_policy.txt",
+                "notice_period_policy.txt",
+                "probation_policy.txt",
+                "probation_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 264.533
+        },
+        {
+            "id": "REIM-001",
+            "category": "Reimbursement",
+            "question": "What is the maximum one-time home office setup allowance?",
+            "expected_source": "reimbursement_policy.txt",
+            "retrieved_sources": [
+                "reimbursement_policy.txt",
+                "work_from_home_policy.txt",
+                "work_from_home_policy.txt",
+                "reimbursement_policy.txt",
+                "work_from_home_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 195.02
+        },
+        {
+            "id": "REIM-002",
+            "category": "Reimbursement",
+            "question": "What is the monthly internet reimbursement limit?",
+            "expected_source": "reimbursement_policy.txt",
+            "retrieved_sources": [
+                "reimbursement_policy.txt",
+                "reimbursement_policy.txt",
+                "reimbursement_policy.txt",
+                "travel_expense_policy.txt",
+                "reimbursement_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 271.332
+        },
+        {
+            "id": "REIM-003",
+            "category": "Reimbursement",
+            "question": "What is the standard deadline for submitting reimbursement claims?",
+            "expected_source": "reimbursement_policy.txt",
+            "retrieved_sources": [
+                "travel_expense_policy.txt",
+                "reimbursement_policy.txt",
+                "exit_process_policy.txt",
+                "reimbursement_policy.txt",
+                "reimbursement_policy.txt"
+            ],
+            "hit_at_1": false,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 2,
+            "reciprocal_rank": 0.5,
+            "latency_ms": 346.422
+        },
+        {
+            "id": "TRAVEL-001",
+            "category": "Travel Expense",
+            "question": "Who must approve international business travel?",
+            "expected_source": "travel_expense_policy.txt",
+            "retrieved_sources": [
+                "travel_expense_policy.txt",
+                "travel_expense_policy.txt",
+                "travel_expense_policy.txt",
+                "reimbursement_policy.txt",
+                "travel_expense_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 170.732
+        },
+        {
+            "id": "TRAVEL-002",
+            "category": "Travel Expense",
+            "question": "Which airfare class is permitted for employees below Director level on flights under 6 hours?",
+            "expected_source": "travel_expense_policy.txt",
+            "retrieved_sources": [
+                "travel_expense_policy.txt",
+                "notice_period_policy.txt",
+                "travel_expense_policy.txt",
+                "travel_expense_policy.txt",
+                "work_from_home_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 177.588
+        },
+        {
+            "id": "TRAVEL-003",
+            "category": "Travel Expense",
+            "question": "What is the deadline for submitting trip-related expenses?",
+            "expected_source": "travel_expense_policy.txt",
+            "retrieved_sources": [
+                "travel_expense_policy.txt",
+                "reimbursement_policy.txt",
+                "travel_expense_policy.txt",
+                "reimbursement_policy.txt",
+                "travel_expense_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 211.815
+        },
+        {
+            "id": "WFH-001",
+            "category": "Work From Home",
+            "question": "How many days per week can eligible employees normally work from home?",
+            "expected_source": "work_from_home_policy.txt",
+            "retrieved_sources": [
+                "work_from_home_policy.txt",
+                "work_from_home_policy.txt",
+                "reimbursement_policy.txt",
+                "work_from_home_policy.txt",
+                "work_from_home_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 182.785
+        },
+        {
+            "id": "WFH-002",
+            "category": "Work From Home",
+            "question": "How much advance notice is required for occasional additional work-from-home days?",
+            "expected_source": "work_from_home_policy.txt",
+            "retrieved_sources": [
+                "work_from_home_policy.txt",
+                "work_from_home_policy.txt",
+                "work_from_home_policy.txt",
+                "notice_period_policy.txt",
+                "maternity_paternity_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 194.69
+        },
+        {
+            "id": "WFH-003",
+            "category": "Work From Home",
+            "question": "What are the core working hours for fully remote employees?",
+            "expected_source": "work_from_home_policy.txt",
+            "retrieved_sources": [
+                "work_from_home_policy.txt",
+                "work_from_home_policy.txt",
+                "work_from_home_policy.txt",
+                "work_from_home_policy.txt",
+                "reimbursement_policy.txt"
+            ],
+            "hit_at_1": true,
+            "hit_at_3": true,
+            "hit_at_5": true,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0,
+            "latency_ms": 181.33
+        }
+    ]
+}

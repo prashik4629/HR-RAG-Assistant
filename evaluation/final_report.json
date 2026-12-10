@@ -1,0 +1,56 @@
+{
+    "project": "HR RAG Assistant",
+    "generated_at": "2026-12-10T09:59:56.205118+00:00",
+    "dataset": {
+        "total_questions": 35,
+        "total_categories": 10,
+        "source_documents": 10
+    },
+    "retrieval_metrics": {
+        "total_questions": 35,
+        "hit_at_1": 0.9714,
+        "hit_at_3": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.9857,
+        "average_latency_ms": 209.634
+    },
+    "answer_metrics": {
+        "evaluated_questions": 35,
+        "keyword_match_rate": 0.9143,
+        "citation_match_rate": 1.0,
+        "automated_pass_rate": 0.9143,
+        "average_latency_ms": 1466.498
+    },
+    "manual_evaluation": {
+        "reviewed_answers": 35,
+        "correct_answers": 34,
+        "incorrect_answers": 1,
+        "factual_accuracy_percent": 97.14,
+        "pending_reviews": 0
+    },
+    "evaluation_limitations": {
+        "false_negatives": [
+            "LEAVE-006",
+            "EXIT-003",
+            "MP-002"
+        ],
+        "false_positives": [
+            "COC-002"
+        ],
+        "unsupported_claims": [
+            {
+                "id": "COC-002",
+                "question": "How can employees confidentially report code of conduct violations?",
+                "notes": "Correct reporting methods but unsupported claims about anonymity and HR monitoring."
+            }
+        ],
+        "notes": [
+            "Evaluation uses the clean HR policy collection.",
+            "Keyword matching does not guarantee factual correctness.",
+            "Citation matching verifies filenames, not line numbers.",
+            "Some generated citation numbering is unverified.",
+            "Noisy-corpus and unsupported-question evaluations remain pending.",
+            "Results apply only to the selected benchmark questions."
+        ]
+    }
+}
